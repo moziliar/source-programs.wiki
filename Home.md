@@ -1,0 +1,2 @@
+Welcome to the source-programs wiki!
+In this wiki we will document data structure and algorithms related to our implementation of a mark-region garbage collector working on a Source Virtual Machine built on Source.
